@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Karyawan App</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f7f8fb;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #2563eb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+      .card {
+        width: min(720px, 100%);
+        background: var(--card);
+        border-radius: 24px;
+        padding: 3rem;
+        box-shadow: 0 30px 120px rgba(15, 23, 42, 0.15);
+        text-align: center;
+      }
+      h1 {
+        margin: 0 0 1rem;
+        font-size: clamp(2rem, 4vw, 3rem);
+      }
+      p {
+        margin: 0 auto 1.5rem;
+        max-width: 520px;
+        font-size: 1rem;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.4rem;
+        padding: 0.9rem 1.8rem;
+        border-radius: 999px;
+        border: none;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 600;
+        font-size: 1rem;
+        text-decoration: none;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(37, 99, 235, 0.35);
+      }
+      .meta {
+        margin-top: 2rem;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      .meta a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      @media (max-width: 640px) {
+        body {
+          padding: 1.5rem;
+        }
+        .card {
+          padding: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Manajemen Seragam Karyawan</h1>
+      <p>
+        Aplikasi internal untuk memantau distribusi seragam, pencatatan riwayat
+        pengambilan, dan pelacakan stok. Unggah berkas ini ke GitHub Pages atau
+        server apa pun sebagai beranda statis yang langsung terhubung ke modul
+        login aplikasi utama.
+      </p>
+      <a class="cta" href="views/auth/login.php">Masuk ke Aplikasi</a>
+      <p class="meta">
+        Pastikan folder aplikasi tetap disertakan saat diunggah. Dokumentasi
+        tambahan tersedia di berkas <a href="README.md">README</a>.
+      </p>
+    </main>
+  </body>
+</html>
+
